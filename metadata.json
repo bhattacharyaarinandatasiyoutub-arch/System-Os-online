@@ -1,0 +1,6 @@
+{
+  "name": "Huawei Simulator",
+  "description": "Simulated environment with Chrome, 32 system apps, and performance features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
